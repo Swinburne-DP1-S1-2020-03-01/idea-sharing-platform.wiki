@@ -3,6 +3,7 @@
 | Column       | Email VARCHAR(40) NOT NULL  | Username VARCHAR(30)  | Password VARCHAR(10) NOT NULL |
 |--------------|-----------------------------|-----------------------|-------------------------------|
 | Example Data | ‘johncitizen@google.com’    | John117               | MyPa55w0RD                    |
+
 The primary key of the users table is the email, as a user should only be able to make 1 account using 1 email.
 
 ## Posts Table
