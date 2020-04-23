@@ -8,8 +8,8 @@ The primary key of the users table is the email, as a user should only be able t
 
 ## Posts Table
 
-| Column Data Type       | Id int NOT NULL AUTO_INCREMENT | Title VARCHAR(30)         | Content TEXT |
-|--------------|--------------------------------|---------------------------|--------------|
-| Example Data | '5'                            | 'Programming at swinburne'| 'programming at swinburne starts in the first year...'  |
+| Column Data Type       | Id int NOT NULL AUTO_INCREMENT | Title VARCHAR(30)         | Content TEXT |Date posted | Owner |
+|--------------|--------------------------------|---------------------------|--------------|-----------------|------------|--------------|
+| Example Data | '5'                            | 'Programming at swinburne'| 'programming at swinburne starts in the first year...'  | '23:04:2020' | 123450 |
 
 The primary key of the posts table is the Id
