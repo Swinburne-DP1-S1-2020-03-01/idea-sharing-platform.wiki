@@ -11,3 +11,5 @@ The primary key of the users table is the email, as a user should only be able t
 | Column       | Id int NOT NULL AUTO_INCREMENT | Title VARCHAR(30)         | Content TEXT |
 |--------------|--------------------------------|---------------------------|--------------|
 | Example Data | '5'                            | 'Programming at swinburne'| 'programming at swinburne starts in the first year...'  |
+
+The primary key of the posts table is the Id
