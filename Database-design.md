@@ -14,16 +14,19 @@ The primary key of the users table is the email, as a user should only be able t
 
 The primary key of the posts table is the Id
 ## SQL Commands
-CREATE TABLE Users (
-
+```CREATE TABLE Users (
 	Id int NOT NULL AUTO_INCREMENT,
-
 	Email VARCHAR(40) NOT NULL,
-
 	Username VARCHAR(30),
-
 	Password VARCHAR(10) NOT NULL,
-
 	PRIMARY KEY (Id)
-
 );
+
+CREATE TABLE Posts (
+	Id int NOT NULL AUTO_INCREMENT,
+	Title VARCHAR(30),
+	Content TEXT
+	Date_posted DATE
+	OwnerId Int NOT NULL
+	PRIMARY (Id)
+);```
