@@ -52,5 +52,5 @@ SELECT Id,Title,Content,Date_posted,OwnerId FROM Posts;
 To insert a row into the users table
 ```SQL
 INSERT INTO Users (Id,Username,Password,Email)
-VALUES (1,John117,pa55w0Rd,john@gmail.com)
+VALUES ("1","John117","pa55w0Rd","john@gmail.com")
 ```
