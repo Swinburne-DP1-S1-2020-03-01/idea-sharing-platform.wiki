@@ -13,7 +13,7 @@ The primary key of the users table is the email, as a user should only be able t
 | Example Data | '5'                            | 'Programming at swinburne'| 'programming at swinburne starts in the first year...'  | '23:04:2020' | 123450 |
 
 The primary key of the posts table is the Id
-## SQL Commands
+## SQL Commands for DB Creation
 ```SQL
 CREATE TABLE Users (
 	Id int NOT NULL AUTO_INCREMENT,
@@ -31,3 +31,16 @@ CREATE TABLE Posts (
 	OwnerId Int NOT NULL
 	PRIMARY (Id)
 );```
+## SQL Commands for DB Data Retrieval
+The first command you should run to make sure you are using the correct table and DB is:
+```SQL
+USE idea_sharing_platform
+```
+To retrieve all user data from the users table:
+```SQL
+SELECT Id,Username,Password,Email FROM Users
+```
+To retrieve all post data, use this query:
+```SQL
+SELECT Id,Title,Content,Date_posted,OwnerId FROM Posts
+```
