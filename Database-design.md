@@ -46,3 +46,10 @@ To retrieve all post data, use this query:
 ```SQL
 SELECT Id,Title,Content,Date_posted,OwnerId FROM Posts;
 ```
+
+## SQL Commands for DB Data Insertion
+To insert a row into the users table
+```SQL
+INSERT INTO Users (Id,Username,Password,Email)
+VALUES (1,John117,pa55w0Rd,john@gmail.com)
+```
