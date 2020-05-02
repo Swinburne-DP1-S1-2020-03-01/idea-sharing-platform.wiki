@@ -26,10 +26,11 @@ CREATE TABLE Users (
 CREATE TABLE Posts (
 	Id int NOT NULL AUTO_INCREMENT,
 	Title VARCHAR(30),
-	Content TEXT
-	Date_posted DATE
-	OwnerId Int NOT NULL
-	PRIMARY (Id)
+	Content TEXT,
+	Date_posted DATE,
+	OwnerId Int NOT NULL,
+	PRIMARY KEY (Id),
+	FOREIGN KEY (OwnerId) REFERENCES Users(Id)
 );
 ```
 
