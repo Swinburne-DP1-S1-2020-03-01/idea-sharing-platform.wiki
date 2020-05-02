@@ -30,7 +30,9 @@ CREATE TABLE Posts (
 	Date_posted DATE
 	OwnerId Int NOT NULL
 	PRIMARY (Id)
-);```
+);
+```
+
 ## SQL Commands for DB Data Retrieval
 The first command you should run to make sure you are using the correct table and DB is:
 ```SQL
