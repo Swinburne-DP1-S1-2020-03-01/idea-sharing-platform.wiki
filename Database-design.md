@@ -36,13 +36,13 @@ CREATE TABLE Posts (
 ## SQL Commands for DB Data Retrieval
 The first command you should run to make sure you are using the correct table and DB is:
 ```SQL
-USE idea_sharing_platform
+USE idea_sharing_platform;
 ```
 To retrieve all user data from the users table:
 ```SQL
-SELECT Id,Username,Password,Email FROM Users
+SELECT Id,Username,Password,Email FROM Users;
 ```
 To retrieve all post data, use this query:
 ```SQL
-SELECT Id,Title,Content,Date_posted,OwnerId FROM Posts
+SELECT Id,Title,Content,Date_posted,OwnerId FROM Posts;
 ```
