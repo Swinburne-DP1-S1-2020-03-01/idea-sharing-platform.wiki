@@ -30,6 +30,7 @@ CREATE TABLE Posts (
 	Content TEXT,
 	Date_posted DATE,
 	OwnerId Int NOT NULL,
+	Draft BOOLEAN NOT NULL,
 	PRIMARY KEY (Id),
 	FOREIGN KEY (OwnerId) REFERENCES Users(Id)
 );
