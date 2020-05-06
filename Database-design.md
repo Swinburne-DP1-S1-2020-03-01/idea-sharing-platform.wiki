@@ -58,7 +58,7 @@ VALUES ("1","John117","pa55w0Rd","john@gmail.com", "2020-05-06");
 ```
 To insert a row into the posts table:
 ```SQL
-INSERT INTO Posts (Id,Title,Content,Date_posted,OwnerId)
+INSERT INTO Posts (Id,Title,Content,Date_posted,OwnerId,Draft)
 VALUES ("1","Programming at swinburne","Programming at swinburne is good","05/05/05","1",True);
 ```
 Please note that the OwnerId for the post should refer to the Id of a user in the database.
