@@ -1,6 +1,6 @@
 ## Users Table
 
-| Column Data Type   |  Id int NOT NULL AUTO_INCREMENT | Email VARCHAR(40) NOT NULL  | Username VARCHAR(30)  | Password VARCHAR(10) NOT NULL |
+| Column Data Type   |  Id int NOT NULL AUTO_INCREMENT | Email VARCHAR(40) NOT NULL  | Username VARCHAR(30)  | Password VARCHAR(30) NOT NULL |
 |--------------|-----------------------------|-----------------------|-------------------------------|------------|
 | Example Data | 123450 |‘johncitizen@google.com’    | John117               | MyPa55w0RD                    |
 
@@ -17,9 +17,9 @@ The primary key of the posts table is the Id
 ```SQL
 CREATE TABLE Users (
 	Id int NOT NULL AUTO_INCREMENT,
-	Email VARCHAR(40) NOT NULL,
+	Email VARCHAR(40) NOT NULL UNIQUE,
 	Username VARCHAR(30),
-	Password VARCHAR(10) NOT NULL,
+	Password VARCHAR(30) NOT NULL,
 	Date_Joined DATE NOT NULL,
 	PRIMARY KEY (Id)
 );
