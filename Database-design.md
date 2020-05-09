@@ -15,6 +15,8 @@ The primary key of the users table is the email, as a user should only be able t
 The primary key of the posts table is the Id
 ## SQL Commands for DB Creation
 ```SQL
+CREATE DATABASE voces_db
+
 CREATE TABLE Users (
 	Id int NOT NULL AUTO_INCREMENT,
 	Email VARCHAR(40) NOT NULL UNIQUE,
