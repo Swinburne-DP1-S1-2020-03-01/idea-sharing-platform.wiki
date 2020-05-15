@@ -23,6 +23,7 @@ CREATE TABLE Users (
 	Username VARCHAR(30),
 	Password VARCHAR(30) NOT NULL,
 	Date_Joined DATE NOT NULL,
+	image_url VARCHAR(40),
 	PRIMARY KEY (Id)
 );
 
@@ -33,6 +34,7 @@ CREATE TABLE Posts (
 	Date_posted DATE,
 	OwnerId Int NOT NULL,
 	Draft BOOLEAN NOT NULL,
+	image_url VARCHAR(40),
 	PRIMARY KEY (Id),
 	FOREIGN KEY (OwnerId) REFERENCES Users(Id)
 );
