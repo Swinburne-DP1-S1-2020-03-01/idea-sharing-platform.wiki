@@ -18,7 +18,7 @@ The primary key of the posts table is the Id
 CREATE DATABASE voces_db
 
 CREATE TABLE Users (
-	Id int NOT NULL AUTO_INCREMENT,
+	Id INT NOT NULL AUTO_INCREMENT,
 	Email VARCHAR(40) NOT NULL UNIQUE,
 	Username VARCHAR(30),
 	Password VARCHAR(30) NOT NULL,
