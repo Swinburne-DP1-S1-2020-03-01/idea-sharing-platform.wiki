@@ -12,9 +12,8 @@ The whole pipeline will be divided into three build checks, each check is run by
 
 ### PHP Syntax Check + PHPUnit test
 
-echo Running PHP syntax check
-
 ```
+echo Running PHP syntax check
 for file in `find -type f -name "*.php"`; do
     [ -f "$file" ] || continue
     output=`C:/php/php -l $file`
